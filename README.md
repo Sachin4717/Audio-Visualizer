@@ -1,0 +1,1 @@
+Add DEEPGRAM_API_KEY and run frontend & backend
